@@ -1,35 +1,9 @@
 ---
 name: itsm-service-management
 description: Orchestrate IT service management — handle support requests with KB-first resolution, triage incidents, manage ticket lifecycle, process change requests, and track SLA compliance. Use when handling IT support issues, triaging incidents, checking SLA status, creating change requests, searching the knowledge base, or reviewing open tickets.
-version: "1.0.0"
 license: Apache-2.0
 compatibility: Requires mcp-itsm server connected. Optional: mcp-slack, mcp-notifications, mcp-email for escalation workflows.
-allowed-tools:
-  - handle_support_request
-  - auto_triage
-  - diagnose_ticket
-  - create_ticket
-  - get_ticket
-  - search_tickets
-  - update_ticket
-  - transition_ticket
-  - assign_ticket
-  - route_ticket
-  - close_ticket
-  - get_sla
-  - open_change_request
-  - search_knowledge
-tags:
-  - business
-  - itsm
-  - incidents
-  - service-desk
-  - knowledge-base
-  - sla
-references:
-  - references/tool-sequences.md
-  - references/cross-mcp-workflows.md
-  - references/examples.md
+allowed-tools: [handle_support_request, auto_triage, diagnose_ticket, create_ticket, get_ticket, search_tickets, update_ticket, transition_ticket, assign_ticket, route_ticket, close_ticket, get_sla, open_change_request, search_knowledge]
 metadata:
   author: Zavora AI
   mcp-server: mcp-itsm
